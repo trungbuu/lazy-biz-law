@@ -1,0 +1,133 @@
+{
+  "max_age_days": 30,
+  "as_of": "2026-12-11",
+  "note": "Ngày rà theo chủ đề. Chủ đề quá max_age_days hoặc nhãn yếu phải được nói rõ trong câu trả lời.",
+  "topics": [
+    {
+      "id": "cap-nhat-2026-12",
+      "file": "references/14-cap-nhat-2026-12.md",
+      "reviewed": "2026-12-11",
+      "status": "SECONDARY_ONLY",
+      "note": "2 văn bản VERIFIED, các luật mới thông qua chưa có số hiệu"
+    },
+    {
+      "id": "giam-thue-nq43",
+      "file": "references/14-cap-nhat-2026-12.md",
+      "reviewed": "2026-12-11",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "NĐ 398/2026 hướng dẫn NQ 43"
+    },
+    {
+      "id": "phat-lao-dong",
+      "file": "references/14-cap-nhat-2026-12.md",
+      "reviewed": "2026-12-11",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "NĐ 283/2026"
+    },
+    {
+      "id": "luong-toi-thieu-2027",
+      "file": "references/14-cap-nhat-2026-12.md",
+      "reviewed": "2026-12-11",
+      "status": "SECONDARY_ONLY",
+      "note": "NĐ 399/2026"
+    },
+    {
+      "id": "luat-moi-2027",
+      "file": "references/14-cap-nhat-2026-12.md",
+      "reviewed": "2026-12-11",
+      "status": "SECONDARY_ONLY",
+      "note": "3 luật thuế, Kế toán, BHXH, DNNVV"
+    },
+    {
+      "id": "thue-doanh-nghiep",
+      "file": "references/05-tax.md",
+      "reviewed": "2026-10-28",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "bản gốc; giảm 30% đã cập nhật ở 14"
+    },
+    {
+      "id": "ke-toan",
+      "file": "references/04-accounting.md",
+      "reviewed": "2026-10-28",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "bản gốc"
+    },
+    {
+      "id": "hkd-hoa-don",
+      "file": "references/09-hkd-tax-invoices.md",
+      "reviewed": "2026-10-30",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "bản gốc; chưa khóa chuỗi sửa đổi sau 01/07/2026"
+    },
+    {
+      "id": "bao-cao-su-dung-lao-dong",
+      "file": "references/10-labor-usage-report.md",
+      "reviewed": "2026-12-05",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "căn cứ dẫn qua công văn Sở Nội vụ Hà Nội"
+    },
+    {
+      "id": "bao-cao-lao-dong-cuoi-nam",
+      "file": "references/11-year-end-labor-reports.md",
+      "reviewed": "2026-12-05",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "mức phạt đã kiểm ở 14; hạn và diện vẫn qua bài tổng hợp"
+    },
+    {
+      "id": "hang-qua-san",
+      "file": "references/12-cross-border-ecommerce.md",
+      "reviewed": "2026-12-07",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "NĐ 417/2026, hiệu lực 01/03/2027"
+    },
+    {
+      "id": "dang-ky-kinh-doanh",
+      "file": "assets/checklist-thu-tuc-dang-ky-kinh-doanh.md",
+      "reviewed": "2026-12-05",
+      "status": "VERIFIED_SOURCE_TEXT",
+      "note": "NĐ 168/2025, NĐ 296/2026, TT 68 + TT 121"
+    },
+    {
+      "id": "luat-dnnvv-chu-tich",
+      "file": "references/02-draft-sme-law-2026.md",
+      "reviewed": "2026-12-11",
+      "status": "DRAFT_ONLY",
+      "note": "luật đã thông qua 20/11/2026, điều khoản Chủ tịch chưa xác minh"
+    },
+    {
+      "id": "quan-tri-tnhh-mtv",
+      "file": "references/03-governance-tnhh-mtv.md",
+      "reviewed": "2026-10-17",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "bản gốc"
+    },
+    {
+      "id": "mo-hinh-kinh-doanh",
+      "file": "references/01-entity-models.md",
+      "reviewed": "2026-10-17",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "bản gốc"
+    },
+    {
+      "id": "chuyen-doi-hkd",
+      "file": "references/06-conversion-playbook.md",
+      "reviewed": "2026-10-17",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "bản gốc"
+    },
+    {
+      "id": "danh-ba-so-noi-vu",
+      "file": "assets/danh-ba-so-noi-vu-34-tinh.md",
+      "reviewed": "2026-11-30",
+      "status": "SECONDARY_ONLY",
+      "note": "lấy từ cẩm nang cộng đồng, ngày ước theo đợt 11/2026"
+    },
+    {
+      "id": "lich-tuan-thu",
+      "file": "assets/lich-tuan-thu-12-2026-q1-2027.md",
+      "reviewed": "2026-12-11",
+      "status": "VALIDITY_UNCONFIRMED",
+      "note": "tổng hợp từ các chuyên đề, xem nhãn từng dòng"
+    }
+  ]
+}
